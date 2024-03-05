@@ -25,18 +25,21 @@ Wat hebben we nodig?
 
 Scores (-5 t/m 5) invullen en optellen per sdg voor een totaal
 Content model is min of meer in de smiezen
-Doelen etc:
+
+### Doelen etc:
 Backlog doel 1
 Styleguide van Squad E gebruiken
 Focus op het afmaken van het idee van Michel
 na 12 weken een demo af hebben (hopelijk)
-Extra notes:
-11 weken de tijd voor de opdracht
-Donut model voor Milieu vriendelijkheid: sociale aspecten middelste ring sdgs buitenste ring
-We maken 1 database
-Goede basis (zie anna en kaan project)
-Maak een verbeterde wireflowen sitemap
-Tabel:
+
+### Extra notes:
+* 11 weken de tijd voor de opdracht
+* Donut model voor Milieu vriendelijkheid: sociale aspecten middelste ring sdgs buitenste ring
+* We maken 1 database
+* Goede basis (zie anna en kaan project)
+* Maak een verbeterde wireflowen sitemap
+
+### Tabel:
 Bedrijf > stakeholders
 
 SDG + stakeholders> SDG per stakeholder
